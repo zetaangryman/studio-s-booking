@@ -1,0 +1,6 @@
+name = "studio-s-booking"
+main = "_worker.js"
+
+[[kv_namespaces]]
+binding = "BOOKINGS_KV"
+id = "fc5042a22a1640f2a3398c63dec5337c"
