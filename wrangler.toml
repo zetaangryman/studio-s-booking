@@ -1,6 +1,8 @@
 name = "studio-s-booking"
 main = "_worker.js"
+compatibility_date = "2026-12-01"
 
 [[kv_namespaces]]
 binding = "BOOKINGS_KV"
 id = "fc5042a22a1640f2a3398c63dec5337c"
+
