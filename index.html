@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio S — Online zakazivanje | Istočno Sarajevo / Lukavica</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="widget-wrap">
+    <section class="hero-card">
+      <div class="hero-top">
+        <div>
+          <div class="salon-tag">Muški &amp; ženski frizerski salon</div>
+          <h1 class="salon-title">Frizerski salon Studio S</h1>
+          <div class="salon-location">Istočno Sarajevo / Lukavica</div>
+        </div>
+        <a href="#zakazivanje" class="online-pill">
+          <span class="dot"></span>
+          Zakazivanje online
+        </a>
+      </div>
+
+      <p class="salon-desc">
+        Širok izbor muških i ženskih tretmana na jednom mjestu — šišanje, pranje, feniranje, njega,
+        dekolorizacija, preliv, airtouch, balayage, pramenovi, nadogradnja kose, keratin, botox kose
+        i svečane frizure.
+      </p>
+    </section>
+
+    <div class="tabs" id="tabs"></div>
+    <div id="servicesList"></div>
+
+    <section class="booking-card" id="zakazivanje">
+      <div class="booking-heading">
+        <h3>Zakazivanje online</h3>
+        <span class="booking-sub">Zauzeti termini se ažuriraju svima u realnom vremenu</span>
+      </div>
+
+      <div class="form-grid">
+        <div>
+          <label for="dateField">Datum</label>
+          <input type="date" id="dateField" />
+        </div>
+        <div>
+          <label for="nameField">Ime i prezime</label>
+          <input type="text" id="nameField" placeholder="Unesi ime i prezime" />
+        </div>
+        <div>
+          <label for="phoneField">Broj telefona</label>
+          <input type="tel" id="phoneField" placeholder="Npr. 065 / 066 ..." />
+        </div>
+      </div>
+
+      <label>Termini za odabrani datum</label>
+      <div class="slots-wrap" id="slotsList"></div>
+      <div class="booked-note" id="bookedNote">Učitavanje termina...</div>
+
+      <div class="summary-box" id="summaryBox"></div>
+
+      <button type="button" class="submit-btn" id="bookBtn">Pošalji online rezervaciju</button>
+      <div class="confirm-box" id="confirmBox"></div>
+      <div class="error-box" id="errorBox"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
